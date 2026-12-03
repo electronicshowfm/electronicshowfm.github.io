@@ -1,0 +1,16 @@
+[
+  {
+    "station": "re:union Radio",
+    "mix": "ES027",
+    "start": "2026-12-04T12:00:00+01:00",
+    "end": "2026-12-04T13:00:00+01:00",
+    "url": "https://reunion-radio.com/"
+  },
+  {
+    "station": "FREIRAD",
+    "mix": "ES027.1 · FREIfenster",
+    "start": "2026-12-18T19:00:00+01:00",
+    "end": "2026-12-18T20:00:00+01:00",
+    "url": "https://www.freirad.at/"
+  }
+]

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090f1d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="./app.css">
+<script src="./app.js" defer></script>
+<title>Electronic Show</title>
+</head>
+<body>
+<header><img src="../img/ES_Emblem_512.png" alt="" width="44" height="44"><strong>Electronic Show</strong></header>
+<main>
+<section id="ecouter">
+<h1>Écouter</h1>
+<article class="card hero">
+<img id="cover" src="../img/ES_Logo_512.png" alt="">
+<div><p id="episode-label" class="label">Dernier mix</p><h2 id="episode">Electronic Show sur Mixcloud</h2>
+<button id="play" hidden>Ouvrir le lecteur</button>
+<a id="external" href="https://www.mixcloud.com/FlorianMallet/">Écouter sur Mixcloud</a>
+<p id="status" role="status"></p></div>
+</article>
+<div id="player"></div>
+<h2>Archives</h2>
+<label for="archive-filter">Afficher</label>
+<select id="archive-filter">
+<option value="tous">Tous les mixes</option>
+<option value="es">Electronic Show</option>
+<option value="bfr">BFR</option>
+<option value="guest">Guests</option>
+</select>
+<p id="archive-empty" hidden>Aucun épisode de cette catégorie dans les derniers mixes.</p>
+<ul id="archive"></ul>
+<a href="https://www.mixcloud.com/FlorianMallet/">Tous les mixes sur Mixcloud</a>
+</section>
+<section id="radio" hidden>
+<h1>Radio</h1>
+<div id="broadcasts" class="stack"></div>
+</section>
+<section id="univers" hidden>
+<h1>Univers</h1>
+<h2>Productions</h2>
+<a class="cover-link" href="../productions/"><img src="../img/phoenix.jpg" alt="Phoenix"><img src="../img/pilier.png" alt="Pilier"><span>Écouter les productions</span></a>
+<div class="stack">
+<a class="card" href="../univers/">Découvrir Electronic Show</a>
+<a class="card" href="../univers/histoire/">L’histoire d’Electronic Show</a>
+<a class="card" href="../univers/florian/">Florian Mallet</a>
+<a class="card" href="../collaborer/">Collaborer</a>
+</div>
+<details><summary>Installer sur iPhone</summary><p>Dans Safari, touche Partager, puis Sur l’écran d’accueil.</p></details>
+</section>
+</main>
+<nav aria-label="Navigation principale">
+<a href="#ecouter" aria-current="page">Écouter</a><a href="#radio">Radio</a><a href="#univers">Univers</a>
+</nav>
+</body>
+</html>

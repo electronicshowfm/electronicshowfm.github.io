@@ -105,3 +105,28 @@ loadEpisodes();
 loadBroadcasts();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
+async function loadStations() {
+  const host = document.getElementById('stations');
+  try {
+    const response = await fetch('./stations.json');
+    if (!response.ok) throw new Error('Annuaire indisponible');
+    const stations = await response.json();
+    for (const [station, url, format] of stations) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = url;
+      link.textContent = station;
+      const detail = document.createElement('small');
+      detail.textContent = format;
+      link.append(detail);
+      row.append(link);
+      host.append(row);
+    }
+  } catch {
+    const row = document.createElement('li');
+    row.textContent = 'Annuaire temporairement indisponible.';
+    host.append(row);
+  }
+}
+loadStations();
+

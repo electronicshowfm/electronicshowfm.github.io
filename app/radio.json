@@ -12,5 +12,40 @@
     "start": "2026-12-18T19:00:00+01:00",
     "end": "2026-12-18T20:00:00+01:00",
     "url": "https://www.freirad.at/"
+  },
+  {
+    "station": "Radio Club",
+    "mix": "ES027",
+    "start": "2026-12-05T20:00:00+01:00",
+    "end": "2026-12-05T21:00:00+01:00",
+    "url": "https://radioclub.fr/"
+  },
+  {
+    "station": "VertiClub Radio",
+    "mix": "Electronic Show",
+    "start": "2027-01-23T20:00:00+01:00",
+    "end": "2027-01-23T22:00:00+01:00",
+    "url": "https://www.verticlubradio.com/"
+  },
+  {
+    "station": "VertiClub Radio",
+    "mix": "Electronic Show",
+    "start": "2027-02-20T20:00:00+01:00",
+    "end": "2027-02-20T22:00:00+01:00",
+    "url": "https://www.verticlubradio.com/"
+  },
+  {
+    "station": "VertiClub Radio",
+    "mix": "Electronic Show",
+    "start": "2027-03-13T20:00:00+01:00",
+    "end": "2027-03-13T22:00:00+01:00",
+    "url": "https://www.verticlubradio.com/"
+  },
+  {
+    "station": "VertiClub Radio",
+    "mix": "Electronic Show",
+    "start": "2027-04-10T20:00:00+02:00",
+    "end": "2027-04-10T22:00:00+02:00",
+    "url": "https://www.verticlubradio.com/"
   }
 ]

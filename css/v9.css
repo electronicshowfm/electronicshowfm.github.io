@@ -45,6 +45,11 @@ button{color:inherit}
 p{text-align:justify;text-justify:inter-word;hyphens:auto}
 @media(max-width:800px){.social-rail{top:auto;right:50%;bottom:10px;translate:50% 0;flex-direction:row;padding:6px;background:rgba(5,6,8,.92);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(12px)}.social-rail a{width:47px;height:38px}}
 
-.terminal--news{left:5vw;top:50%;translate:0 -50%}
-@media(min-width:801px) and (max-height:605px){body{overflow:auto}.console{min-height:480px}}
+.terminal--news{left:50%;top:18%;translate:-50% 0}
+@media(min-width:801px) and (max-height:960px){
+  body{overflow:auto}
+  .console{min-height:650px}
+  .terminal--listen,.terminal--news,.terminal--productions{top:14%}
+  .core{top:53%;width:min(27vw,260px)}
+}
 @media(max-width:800px){.console{min-height:1100px}}

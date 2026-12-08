@@ -1,2 +1,2 @@
-// Add the HTTPS URL of the published double opt-in subscription form.
-window.esNewsletterFormUrl = '';
+// Public Brevo form with double opt-in enabled.
+window.esNewsletterFormUrl = 'https://cdb7da4c.sibforms.com/serve/MUIFAHqBahL95I0qfOxci1Yuu4o2GhvqxJYmQokpu2XAjnRlC5dANoEPjtrzc2SfXdp0mgbAw0MW8QIm6cnkSCzDH-e0Ys0Ezesmbs85pgUQGF67Q6ycXGxSHnm80ChcpDWSPGQ6xekhmB0mG8J5281q9GPRXAZA1kfs-5T4r6Iq1dr8h8STRbB_GjAXjxi_7G-Z7lOq9NpCJuPTLA==';

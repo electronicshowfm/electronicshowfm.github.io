@@ -1,0 +1,16 @@
+[hidden] { display: none !important; }
+.editorial-panel {
+  margin-top: 24px;
+  padding: clamp(14px, 4vw, 36px);
+  scroll-margin-top: 100px;
+}
+.editorial-panel h2 {
+  margin: 0;
+  font: 400 clamp(1.7rem, 5vw, 3.2rem)/1.1 'Anton', sans-serif;
+}
+.editorial-panel p { color: #b7c3d6; line-height: 1.65; }
+.editorial-panel button { color: white; cursor: pointer; font-family: inherit; }
+.editorial-panel button:disabled { opacity: .7; cursor: wait; }
+.editorial-inline:focus-visible, .editorial-panel :focus-visible { outline: 2px solid #81baff; outline-offset: 4px; }
+.tiktok-embed { width: 100%; max-width: 720px; margin: 12px 0 0; }
+[data-tiktok-feed] { overflow-x: auto; }

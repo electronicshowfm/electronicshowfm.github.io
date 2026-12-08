@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Actu — Electronic Show</title>
+  <meta name="description" content="L’actualité électronique, les découvertes et les extraits de mixes d’Electronic Show.">
+  <link rel="canonical" href="https://electronicshow.fr/actu/">
+  <link rel="alternate" hreflang="fr" href="https://electronicshow.fr/actu/">
+  <link rel="alternate" hreflang="en" href="https://electronicshow.fr/en/news/">
+  <link rel="icon" href="../img/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../css/inner.css">
+  <link rel="stylesheet" href="../css/editorial.css">
+  <script defer src="../js/newsletter-config.js"></script>
+  <script defer src="../js/editorial.js"></script>
+</head>
+<body>
+  <div class="shell-inner">
+    <header class="topbar inner-top">
+      <a class="back" href="../">RETOUR À LA CONSOLE</a>
+      <nav class="language" aria-label="Langue">
+        <span class="is-active">FR</span><span>/</span><a href="../en/news/">EN</a>
+      </nav>
+    </header>
+    <main class="page">
+      <h1>ACTU <span>ES.</span></h1>
+      <p class="lead">L’actualité électronique, les découvertes et les extraits de mixes d’Electronic Show.</p>
+      <a href="#newsletter" class="btn editorial-inline">Newsletter</a>
+      <section class="editorial-panel panel" aria-labelledby="latest-tiktok">
+        <h2 id="latest-tiktok">Dernières publications TikTok</h2>
+        <div class="button-row">
+          <button type="button" class="btn btn--blue" data-load-tiktok hidden>Afficher les vidéos TikTok</button>
+          <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm" target="_blank" rel="noopener noreferrer">Ouvrir TikTok</a>
+        </div>
+        <p role="status" data-tiktok-status data-loading="Chargement de TikTok…" data-error="TikTok ne se charge pas ici. Tu peux ouvrir directement le profil."></p>
+        <div data-tiktok-feed></div>
+      </section>
+      <section id="newsletter" class="editorial-panel panel" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title">Newsletter Electronic Show</h2>
+        <p>Tous les quinze jours, reçois le nouveau mix, les prochains passages radio et une pépite du moment.</p>
+        <p data-newsletter-pending>Les inscriptions ouvriront prochainement.</p>
+        <a class="btn btn--blue" data-newsletter-link hidden>S’inscrire à la newsletter</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

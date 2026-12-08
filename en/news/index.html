@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>News — Electronic Show</title>
+  <meta name="description" content="Electronic music news, discoveries and clips from Electronic Show.">
+  <link rel="canonical" href="https://electronicshow.fr/en/news/">
+  <link rel="alternate" hreflang="fr" href="https://electronicshow.fr/actu/">
+  <link rel="alternate" hreflang="en" href="https://electronicshow.fr/en/news/">
+  <link rel="icon" href="../../img/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../../css/inner.css">
+  <link rel="stylesheet" href="../../css/editorial.css">
+  <script defer src="../../js/newsletter-config.js"></script>
+  <script defer src="../../js/editorial.js"></script>
+</head>
+<body>
+  <div class="shell-inner">
+    <header class="topbar inner-top">
+      <a class="back" href="../">BACK TO CONSOLE</a>
+      <nav class="language" aria-label="Language">
+        <a href="../../actu/">FR</a><span>/</span><span class="is-active">EN</span>
+      </nav>
+    </header>
+    <main class="page">
+      <h1>NEWS <span>ES.</span></h1>
+      <p class="lead">Electronic music news, discoveries and clips from Electronic Show.</p>
+      <a href="#newsletter" class="btn editorial-inline">Newsletter</a>
+      <section class="editorial-panel panel" aria-labelledby="latest-tiktok">
+        <h2 id="latest-tiktok">Latest TikTok posts</h2>
+        <div class="button-row">
+          <button type="button" class="btn btn--blue" data-load-tiktok hidden>Show TikTok videos</button>
+          <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm" target="_blank" rel="noopener noreferrer">Open TikTok</a>
+        </div>
+        <p role="status" data-tiktok-status data-loading="Loading TikTok…" data-error="TikTok could not load here. You can visit the profile directly."></p>
+        <div data-tiktok-feed></div>
+      </section>
+      <section id="newsletter" class="editorial-panel panel" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title">Newsletter Electronic Show</h2>
+        <p>Get the new mix, upcoming radio shows and a track pick in your inbox every two weeks.</p>
+        <p data-newsletter-pending>Sign-ups will open soon.</p>
+        <a class="btn btn--blue" data-newsletter-link hidden>Sign up for the newsletter</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

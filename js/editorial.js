@@ -43,3 +43,13 @@ if (signup && /^https:\/\//.test(window.esNewsletterFormUrl || '')) {
   signup.hidden = false;
   document.querySelector('[data-newsletter-pending]').hidden = true;
 }
+
+const newsletterFrame = document.querySelector('[data-newsletter-frame]');
+if (newsletterFrame && /^https:\/\/[a-z0-9-]+\.sibforms\.com\/serve\//i.test(window.esNewsletterFormUrl || '')) {
+  const signupUrl = new URL(window.esNewsletterFormUrl);
+  const fallback = document.querySelector('[data-newsletter-fallback]');
+  if (fallback) fallback.href = signupUrl.href;
+  signupUrl.pathname = '/v2' + signupUrl.pathname;
+  newsletterFrame.src = signupUrl.href;
+  newsletterFrame.hidden = false;
+}

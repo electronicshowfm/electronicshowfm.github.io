@@ -28,7 +28,7 @@
     "logo": "https://electronicshow.fr/img/ES_Logo_512.png",
     "description": "DJ sets et programmation House, Tech House et Afro House pour événements, radios, bars, restaurants, commerces et salles de sport.",
     "founder": {"@type": "Person", "name": "Florian Mallet", "jobTitle": "DJ et créateur d’Electronic Show"},
-    "sameAs": ["https://www.facebook.com/ElectronicShowFM", "https://www.instagram.com/electronicshowfm/", "https://www.tiktok.com/@electronicshowfm"],
+    "sameAs": ["https://www.facebook.com/ElectronicShowRadio", "https://www.instagram.com/electronicshowfm/", "https://www.tiktok.com/@electronicshowfm"],
     "contactPoint": {"@type": "ContactPoint", "email": "contact@electronicshow.fr", "contactType": "commercial"}
   }
   </script>
@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/v9.css?v=20261208-actus">
+  <link rel="stylesheet" href="css/v9.css?v=20261208-newsletter">
 </head>
 <body>
   <div class="boot" data-boot aria-live="polite">
@@ -45,7 +45,7 @@
     <p data-boot-text>INITIALISATION DU SIGNAL…</p>
   </div>
 
-  <main class="shell">
+  <main class="shell shell--newsletter">
     <header class="topbar">
       <a class="brand" href="./" aria-label="Electronic Show — accueil">
         <img src="img/ES_Logo_512.png" alt="Electronic Show">
@@ -100,7 +100,7 @@
           <span class="terminal__index">05</span>
           <span class="terminal__label" id="social-title">SUIVRE ELECTRONIC SHOW</span>
           <span class="social-links">
-            <a href="https://www.facebook.com/ElectronicShowFM" target="_blank" rel="noreferrer" aria-label="Suivre Electronic Show sur Facebook">
+            <a href="https://www.facebook.com/ElectronicShowRadio" target="_blank" rel="noreferrer" aria-label="Suivre Electronic Show sur Facebook">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.7.3-1 1-1Z"/></svg>
             </a>
             <a href="https://www.instagram.com/electronicshowfm/" target="_blank" rel="noreferrer" aria-label="Suivre Electronic Show sur Instagram">
@@ -137,11 +137,19 @@
       <p class="instruction" data-copy="instruction">SÉLECTIONNEZ UN TERMINAL POUR CONTINUER</p>
     </section>
 
+    <section class="home-newsletter" aria-labelledby="home-newsletter-title">
+      <h2 id="home-newsletter-title">Newsletter Electronic Show</h2>
+      <iframe data-newsletter-frame title="Newsletter Electronic Show" height="342" loading="lazy" hidden></iframe>
+      <a href="actu/#newsletter" data-newsletter-fallback>Ouvrir le formulaire d’inscription</a>
+    </section>
+
     <footer class="footer">
       <nav class="footer__editorial" aria-label="Actu"><a href="actu/">Actu</a><a href="actu/#newsletter">Newsletter</a></nav><span>© 2026 ELECTRONIC SHOW</span>
     </footer>
   </main>
 
   <script src="js/v9.js"></script>
+  <script defer src="js/newsletter-config.js"></script>
+  <script defer src="js/editorial.js?v=20261208-newsletter"></script>
 </body>
 </html>

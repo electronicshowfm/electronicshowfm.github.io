@@ -44,3 +44,7 @@ button{color:inherit}
 .social-rail{position:fixed;right:18px;top:50%;translate:0 -50%;z-index:30;display:flex;flex-direction:column;gap:8px}.social-rail a{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);background:rgba(8,10,14,.88);font-size:.58rem;font-weight:700;letter-spacing:.04em;transition:.25s}.social-rail a:hover{color:#fff;border-color:var(--blue);background:var(--blue);box-shadow:0 0 20px rgba(0,102,255,.35)}
 p{text-align:justify;text-justify:inter-word;hyphens:auto}
 @media(max-width:800px){.social-rail{top:auto;right:50%;bottom:10px;translate:50% 0;flex-direction:row;padding:6px;background:rgba(5,6,8,.92);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(12px)}.social-rail a{width:47px;height:38px}}
+
+.terminal--news{left:5vw;top:50%;translate:0 -50%}
+@media(min-width:801px) and (max-height:605px){body{overflow:auto}.console{min-height:480px}}
+@media(max-width:800px){.console{min-height:1100px}}

@@ -34,3 +34,34 @@ html.es-holidays{
 .es-holidays .popular-post{background:#151b15;border-color:#edc27a35}
 .es-holidays .popular-post p{color:#edc27a}
 .es-holidays .boot p{text-shadow:0 0 24px #edc27a8c}
+
+.holiday-decor{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.holiday-garland{position:absolute;inset:0 2% auto;display:flex;height:clamp(28px,5vh,60px)}
+.holiday-garland__strand{position:relative;flex:1;height:100%;border-bottom:4px solid #28533c;border-radius:0 0 50% 50% / 0 0 90% 90%;filter:drop-shadow(0 2px 6px #d8a64d55)}
+.holiday-garland__strand i{position:absolute;width:6px;height:7px;border-radius:50%;background:currentColor;color:#ffdc91;box-shadow:0 0 7px 1px currentColor;transform:translate(-50%,-20%)}
+.holiday-garland__strand i:nth-child(4n+2){color:#e95b66}
+.holiday-garland__strand i:nth-child(4n+4){color:#8ad6aa}
+.holiday-prop{position:absolute;top:calc(var(--es-core-center,53%) - 6px);translate:0 -50%;width:clamp(120px,16vw,285px);height:clamp(185px,24vw,368px);background:center/contain no-repeat;filter:drop-shadow(0 0 16px #f4be5550)}
+.holiday-prop--santa{left:10%;background-image:url('../img/holiday-santa.webp')}
+.holiday-prop--tree{right:10%;background-image:url('../img/holiday-tree.webp')}
+.holiday-snow,.holiday-snow::after{position:absolute;inset:-240px 0 0;content:"";background:
+  radial-gradient(circle at 16px 27px,#fff9 0 2px,transparent 3px),
+  radial-gradient(circle at 94px 111px,#fff8 0 1px,transparent 2.5px),
+  radial-gradient(circle at 172px 192px,#fff6 0 1.5px,transparent 2.5px),
+  radial-gradient(circle at 232px 45px,#fff7 0 1px,transparent 2.5px);
+  background-size:260px 240px;animation:es-snowfall 18s linear infinite}
+.holiday-snow::after{opacity:.55;background-position:55px 79px,25px 20px,0 93px,37px 54px;animation-duration:28s}
+@keyframes es-snowfall{from{transform:translateY(0)}to{transform:translateY(240px)}}
+@media(max-width:800px){
+  .holiday-garland{height:27px}
+  .holiday-garland__strand i:nth-child(even){display:none}
+  .holiday-prop{top:22%;height:clamp(105px,26vw,195px);width:clamp(74px,20vw,150px)}
+  .holiday-prop--santa{left:1%}
+  .holiday-prop--tree{right:1%}
+}
+@media(max-width:520px){
+  .holiday-prop{top:33%;height:104px;width:78px}
+  .holiday-prop--santa{left:15%}
+  .holiday-prop--tree{right:15%}
+}
+@media(prefers-reduced-motion:reduce){.holiday-snow,.holiday-snow::after{animation:none}}

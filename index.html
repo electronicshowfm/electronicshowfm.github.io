@@ -117,7 +117,7 @@
             </div>
             <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" hidden>
             <input type="hidden" name="locale" value="fr">
-            <small id="newsletter-note">Newsletter tous les quinze jours. Confirmation par e-mail.</small>
+            <small id="newsletter-note" data-success="Vérifie ta boîte mail et clique sur le lien reçu." data-error="Impossible d’envoyer la demande. Réessaie dans un instant." aria-live="polite">Newsletter tous les quinze jours. Confirmation par e-mail.</small>
           </form>
         </section>
         <a class="terminal terminal--collab" href="collaborer/">
@@ -152,5 +152,6 @@
   </main>
 
   <script src="js/v9.js"></script>
+  <script defer src="js/newsletter-signup.js"></script>
 </body>
 </html>

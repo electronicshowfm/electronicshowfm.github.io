@@ -11,8 +11,8 @@
   <link rel="icon" href="../../img/favicon.ico">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../../css/inner.css">
-  <link rel="stylesheet" href="../../css/editorial.css?v=20261208-populaire">
-  <script defer src="../../js/editorial.js?v=20261208-populaire"></script>
+  <link rel="stylesheet" href="../../css/editorial.css?v=20261208-players">
+  <script defer src="../../js/editorial.js?v=20261208-players"></script>
 </head>
 <body>
   <div class="shell-inner">
@@ -22,18 +22,22 @@
         <a href="../../actu/">FR</a><span>/</span><span class="is-active">EN</span>
       </nav>
     </header>
-    <main class="page">
+    <main class="page actu-page">
       <h1>NEWS <span>ES.</span></h1>
-      <p class="lead">Electronic music news, discoveries and clips from Electronic Show.</p>
+      <p class="lead">News, discoveries and clips from Electronic Show.</p>
+      <div class="tiktok-preferences">
+        <p data-tiktok-notice>TikTok may use cookies. Your choice is saved on this browser.</p>
+        <button type="button" class="btn btn--blue" data-tiktok-allow hidden>Allow TikTok players</button>
+        <button type="button" class="btn" data-tiktok-revoke hidden>Disable TikTok players</button>
+      </div>
       <section class="editorial-panel panel" aria-labelledby="popular-tiktok">
         <h2 id="popular-tiktok">Most viewed on TikTok</h2>
-        <p>Most-viewed posts in the public selection checked on 8 December 2026.</p>
+        <p>Views as of 8 December 2026.</p>
         <ol class="popular-grid">
           <li class="popular-post" data-post-id="7715401521336257825">
             <h3>Boris Brejcha · Your City, Your Day</h3>
             <p>34.6 k views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Boris Brejcha · Your City, Your Day" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7715401521336257825" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -42,7 +46,6 @@
             <h3>Charlotte de Witte · Seven years at the top</h3>
             <p>29 k views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Charlotte de Witte · Seven years at the top" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7694414330850200864" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -51,7 +54,6 @@
             <h3>Boris Brejcha at the Fréjus Arena</h3>
             <p>17.6 k views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Boris Brejcha at the Fréjus Arena" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7671568182829747489" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -60,7 +62,6 @@
             <h3>Tomorrowland Winter 2027</h3>
             <p>13.1 k views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Tomorrowland Winter 2027" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7680286907749780769" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -69,7 +70,6 @@
             <h3>Electronic Show video</h3>
             <p>12.5 k views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Electronic Show video" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/video/7663185519760870678" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -78,7 +78,6 @@
             <h3>Elvis Guetta · The Boss</h3>
             <p>9,355 views</p>
             <div class="button-row">
-              <button type="button" class="btn" aria-label="View post here · Elvis Guetta · The Boss" data-play-post hidden>View post here</button>
               <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7704579172533849376" target="_blank" rel="noopener noreferrer">Open on TikTok</a>
             </div>
             <div data-post-player></div>
@@ -88,7 +87,6 @@
       <section class="editorial-panel panel" aria-labelledby="latest-tiktok">
         <h2 id="latest-tiktok">Latest TikTok posts</h2>
         <div class="button-row">
-          <button type="button" class="btn btn--blue" data-load-tiktok hidden>Show TikTok videos</button>
           <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm" target="_blank" rel="noopener noreferrer">Open TikTok</a>
         </div>
         <p role="status" data-tiktok-status data-loading="Loading TikTok…" data-error="TikTok could not load here. You can visit the profile directly."></p>

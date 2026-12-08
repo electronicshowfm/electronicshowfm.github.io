@@ -22,3 +22,11 @@
 .popular-post .button-row{gap:8px;margin-top:12px}
 .popular-post .btn{min-height:44px;padding:0 12px}
 .popular-post iframe{display:block;width:100%;aspect-ratio:9/16;border:0;margin-top:14px}
+
+.actu-page .lead,.actu-page p{text-align:left;hyphens:none}
+.actu-page .lead{max-width:none;margin-bottom:24px}
+.tiktok-preferences{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.tiktok-preferences p{margin:0;color:#b7c3d6;font-size:.82rem}
+.tiktok-preferences button{color:#fff;background:#151e30;cursor:pointer;font-family:inherit}
+.tiktok-preferences .btn--blue{background:#0053ce}
+.popular-post .button-row{margin-bottom:10px}

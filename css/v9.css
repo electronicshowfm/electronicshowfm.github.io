@@ -54,16 +54,14 @@ p{text-align:justify;text-justify:inter-word;hyphens:auto}
 }
 @media(max-width:800px){.console{min-height:1100px}}
 
-body:has(.shell--newsletter){overflow:auto}
-.shell--newsletter{grid-template-rows:76px auto auto 48px}
-.shell--newsletter .console{min-height:max(650px,calc(100svh - 124px))}
-.home-newsletter{width:min(540px,calc(100% - 36px));margin:0 auto 28px;padding:20px;text-align:center;border:1px solid rgba(255,255,255,.13);background:#10141c}
-.home-newsletter h2{margin:0 0 12px;font:400 clamp(1.35rem,3vw,2rem)/1.15 "Anton",sans-serif}
-.home-newsletter iframe{display:block;width:100%;border:0;background:#fff}
-.home-newsletter iframe[hidden]{display:none}
-.home-newsletter a{display:inline-block;margin-top:12px;color:#c4d2e8;font-size:.8rem;text-decoration:underline}
-@media(max-width:800px){
-  .shell--newsletter{grid-template-rows:66px auto auto 44px}
-  .shell--newsletter .console{min-height:1100px}
-  .home-newsletter{padding:14px}
-}
+
+.social-newsletter{width:100%;margin-top:14px;scroll-margin-top:16px}
+.social-newsletter__fields{display:flex;gap:6px}
+.social-newsletter__fields input,.social-newsletter__fields button{min-height:40px;border:1px solid #536988;color:#fff;font:inherit;font-size:.72rem;padding:0 10px}
+.social-newsletter__fields input{min-width:0;flex:1;background:#0b111c}
+.social-newsletter__fields input::placeholder{color:#b6c4d9}
+.social-newsletter__fields button{background:#0053ce;border-color:#0053ce;cursor:pointer}
+.social-newsletter__fields :focus-visible{outline:2px solid #9ec7ff;outline-offset:2px}
+.social-newsletter small{display:block;color:#aab8cd;margin-top:8px;font-size:.61rem;line-height:1.45}
+@media(min-width:801px) and (max-height:960px){.console{min-height:740px}}
+@media(max-width:800px){.console{min-height:1210px}}

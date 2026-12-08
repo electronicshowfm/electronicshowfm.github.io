@@ -37,19 +37,27 @@ if (loadTikTok && feed && status) {
   });
 }
 
-const signup = document.querySelector('[data-newsletter-link]');
-if (signup && /^https:\/\//.test(window.esNewsletterFormUrl || '')) {
-  signup.href = window.esNewsletterFormUrl;
-  signup.hidden = false;
-  document.querySelector('[data-newsletter-pending]').hidden = true;
-}
-
 const newsletterFrame = document.querySelector('[data-newsletter-frame]');
 if (newsletterFrame && /^https:\/\/[a-z0-9-]+\.sibforms\.com\/serve\//i.test(window.esNewsletterFormUrl || '')) {
   const signupUrl = new URL(window.esNewsletterFormUrl);
-  const fallback = document.querySelector('[data-newsletter-fallback]');
-  if (fallback) fallback.href = signupUrl.href;
   signupUrl.pathname = '/v2' + signupUrl.pathname;
   newsletterFrame.src = signupUrl.href;
   newsletterFrame.hidden = false;
 }
+
+document.querySelectorAll('[data-post-id]').forEach((post) => {
+  const button = post.querySelector('[data-play-post]');
+  const container = post.querySelector('[data-post-player]');
+  if (!button || !container) return;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const player = document.createElement('iframe');
+    player.src = 'https://www.tiktok.com/player/v1/' + post.dataset.postId + '?autoplay=0';
+    player.title = post.querySelector('h3').textContent;
+    player.allow = 'fullscreen';
+    container.append(player);
+    button.disabled = true;
+    player.tabIndex = 0;
+    player.focus();
+  }, { once: true });
+});

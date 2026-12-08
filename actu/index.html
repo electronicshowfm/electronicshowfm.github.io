@@ -11,9 +11,8 @@
   <link rel="icon" href="../img/favicon.ico">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../css/inner.css">
-  <link rel="stylesheet" href="../css/editorial.css">
-  <script defer src="../js/newsletter-config.js"></script>
-  <script defer src="../js/editorial.js"></script>
+  <link rel="stylesheet" href="../css/editorial.css?v=20261208-populaire">
+  <script defer src="../js/editorial.js?v=20261208-populaire"></script>
 </head>
 <body>
   <div class="shell-inner">
@@ -26,7 +25,66 @@
     <main class="page">
       <h1>ACTU <span>ES.</span></h1>
       <p class="lead">L’actualité électronique, les découvertes et les extraits de mixes d’Electronic Show.</p>
-      <a href="#newsletter" class="btn editorial-inline">Newsletter</a>
+      <section class="editorial-panel panel" aria-labelledby="popular-tiktok">
+        <h2 id="popular-tiktok">Les plus vues sur TikTok</h2>
+        <p>Publications les plus vues dans la sélection publique relevée le 8 décembre 2026.</p>
+        <ol class="popular-grid">
+          <li class="popular-post" data-post-id="7715401521336257825">
+            <h3>Boris Brejcha · Your City, Your Day</h3>
+            <p>34,6 k vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Boris Brejcha · Your City, Your Day" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7715401521336257825" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+          <li class="popular-post" data-post-id="7694414330850200864">
+            <h3>Charlotte de Witte · Sept ans au sommet</h3>
+            <p>29 k vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Charlotte de Witte · Sept ans au sommet" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7694414330850200864" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+          <li class="popular-post" data-post-id="7671568182829747489">
+            <h3>Boris Brejcha au Théâtre antique d’Orange</h3>
+            <p>17,6 k vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Boris Brejcha au Théâtre antique d’Orange" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7671568182829747489" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+          <li class="popular-post" data-post-id="7680286907749780769">
+            <h3>Tomorrowland Winter 2027</h3>
+            <p>13,1 k vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Tomorrowland Winter 2027" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7680286907749780769" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+          <li class="popular-post" data-post-id="7663185519760870678">
+            <h3>Vidéo Electronic Show</h3>
+            <p>12,5 k vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Vidéo Electronic Show" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/video/7663185519760870678" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+          <li class="popular-post" data-post-id="7704579172533849376">
+            <h3>Elvis Guetta · The Boss</h3>
+            <p>9 355 vues</p>
+            <div class="button-row">
+              <button type="button" class="btn" aria-label="Voir ici · Elvis Guetta · The Boss" data-play-post hidden>Voir ici</button>
+              <a class="btn editorial-inline" href="https://www.tiktok.com/@electronicshowfm/photo/7704579172533849376" target="_blank" rel="noopener noreferrer">Ouvrir sur TikTok</a>
+            </div>
+            <div data-post-player></div>
+          </li>
+        </ol>
+      </section>
       <section class="editorial-panel panel" aria-labelledby="latest-tiktok">
         <h2 id="latest-tiktok">Dernières publications TikTok</h2>
         <div class="button-row">
@@ -35,12 +93,6 @@
         </div>
         <p role="status" data-tiktok-status data-loading="Chargement de TikTok…" data-error="TikTok ne se charge pas ici. Tu peux ouvrir directement le profil."></p>
         <div data-tiktok-feed></div>
-      </section>
-      <section id="newsletter" class="editorial-panel panel" aria-labelledby="newsletter-title">
-        <h2 id="newsletter-title">Newsletter Electronic Show</h2>
-        <p>Tous les quinze jours, reçois le nouveau mix, les prochains passages radio et une pépite du moment.</p>
-        <p data-newsletter-pending>Les inscriptions ouvriront prochainement.</p>
-        <a class="btn btn--blue" data-newsletter-link hidden>S’inscrire à la newsletter</a>
       </section>
     </main>
   </div>

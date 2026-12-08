@@ -65,3 +65,9 @@ p{text-align:justify;text-justify:inter-word;hyphens:auto}
 .social-newsletter small{display:block;color:#aab8cd;margin-top:8px;font-size:.61rem;line-height:1.45}
 @media(min-width:801px) and (max-height:960px){.console{min-height:740px}}
 @media(max-width:800px){.console{min-height:1210px}}
+
+@media(min-width:801px){
+  .console{--es-core-center:calc(58% - 40px)}
+  .core,.line{top:var(--es-core-center)}
+  .terminal--universe,.terminal--collab{bottom:calc(2% + 40px)}
+}
